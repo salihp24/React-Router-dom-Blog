@@ -1,0 +1,11 @@
+{
+    "users":[
+        {"id":1, "name":"Salih", "place":"Pullara"},
+        {"id":2, "name":"Siddu", "place":"Kdy"},
+        {"id":3, "name":"Sanoob", "place":"Mongam"},
+        {"id":4, "name":"Sulathan", "place":"Arv"},
+        {"id":5, "name":"Shuhaib", "place":"Vvm"},
+        {"id":6, "name":"Aloshy", "place":"Manjeri"}
+
+    ]
+}
